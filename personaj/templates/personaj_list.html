@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Персонажи Free Fire</title>
+</head>
+<body>
+    <h1>Персонажи Free Fire</h1>
+    <ul>
+        {% for c in characters %}
+            <li>
+                <h2>{{ c.name }}</h2>
+                <p><b>Описание:</b> {{ c.description }}</p>
+                <p><b>Сила:</b> {{ c.power }}</p>
+                <p><b>Навык:</b> {{ c.skill }}</p>
+                <p><b>Игра:</b> {{ c.game }}</p>
+                {% if c.imgurl %}
+                    <img src="{{ c.imgurl }}" alt="{{ c.name }}" style="height:150px;">
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
